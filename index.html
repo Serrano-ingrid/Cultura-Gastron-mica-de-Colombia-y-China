@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sabores de Colombia y México</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--HERO -->
+    <header class="hero" id="hero">
+      <div class="hero-inner">
+        <img
+          src="images/tlalpeño.jpg.png"
+          alt="Sopa mexico"
+          class="sopa sopa-left"
+        />
+        <img
+          src="images/Ajiaco.jpg.png"
+          alt="Sopa colombia"
+          class="sopa sopa-right"
+        />
+
+        <div class="nav-row">
+          <div class="logo"><a href="#hero"></a></div>
+
+          <!--Menu-->
+          <button id="btn-burger" class="burger" aria-label="Abrir menú">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+
+          <nav id="main-nav" class="nav">
+            <ul>
+              <li><a href="#inicio">inicio</a></li>
+              <li><a href="#colombia">Comida Colombiana</a></li>
+              <li><a href="#mexico">Comida Mexicana</a></li>
+              <li><a href="#tips">Tips de Nutrición</a></li>
+              <li><a href="#blog">Comentarios</a></li>
+            </ul>
+          </nav>
+          <div id="overlay" class="overlay"></div>
+        </div>
+
+        <div class="hero-content">
+          <h1>Platos Típicos de Colombia y México</h1>
+          <p>
+            Explora los sabores, colores y tradiciones gastronómicas que unen a
+            dos culturas llenas de historia.
+          </p>
+          <a class="btn" href="#colombia">Ver Menú</a>
+        </div>
+      </div>
+
+      <svg
+        class="hero-curve"
+        viewBox="0 0 1440 170"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0,0 C360,120 1080,120 1440,0 L1440,190 L0,190 Z"
+          fill="#ffffff"
+        ></path>
+      </svg>
+    </header>
+
+    <!--COLOMBIA-->
+    <main>
+      <section id="colombia" class="section colombia">
+        <div class="section-inner">
+          <div class="text">
+            <h2>Gastronomía Colombiana</h2>
+            <p>
+              La gastronomía colombiana es el reflejo de un país lleno de
+              contrastes y diversidad cultural. En cada región, los ingredientes
+              locales y las costumbres ancestrales se mezclan para crear una
+              cocina rica en sabores, aromas y texturas. Desde los valles
+              andinos hasta las costas del Caribe y el Pacífico, cada plato
+              cuenta una historia de tradición, familia y alegría. La cocina
+              colombiana no solo alimenta, sino que une y celebra lo que somos.
+            </p>
+          </div>
+
+          <div class="gallery gallery-left">
+            <div class="tall">
+              <img src="images/empanadas.jpeg" alt="Plato alto colombiano" />
+            </div>
+            <div class="square top">
+              <img src="images/sancocho.jpeg" alt="Plato cuadrado 1" />
+            </div>
+            <div class="square bottom">
+              <img src="images/bandeja paisa.jpg" alt="Plato cuadrado 2" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--MÉXICO -->
+      <section id="mexico" class="section mexico">
+        <div class="section-inner">
+          <div class="text right">
+            <h2>Gastronomía Mexicana</h2>
+            <p>
+              La gastronomía mexicana es una manifestación profunda de historia,
+              identidad y orgullo. Funde las raíces indígenas con influencias
+              europeas, dando vida a una cocina vibrante y colorida reconocida
+              en todo el mundo. En cada receta se combinan maíz, chile, especias
+              y una creatividad que trasciende generaciones. Comer en México es
+              vivir una experiencia cultural donde el sabor, el color y la
+              tradición se entrelazan para despertar los sentidos.
+            </p>
+          </div>
+
+          <div class="gallery gallery-right">
+            <div class="square top">
+              <img src="images/tacos.jpeg" alt="Plato cuadrado 1" />
+            </div>
+            <div class="square bottom">
+              <img src="images/flautas.jpeg" alt="Plato cuadrado 2" />
+            </div>
+            <div class="tall">
+              <img src="images/pozole.jpeg" alt="Plato alto mexicano" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--NUTRICION-->
+      <section class="tips" id="tips">
+        <div class="tips-inner">
+          <h2>Consejos de Nutrición</h2>
+          <div class="tips-grid">
+            <div class="tip">
+              <img
+                src="images/alimento.svg"
+                alt="Alimentación balanceada"
+                class="tip-icon"
+              />
+              <p>
+                Mantén una dieta equilibrada priorizando alimentos naturales.
+                Controla las porciones y recuerda hidratarte para sentirte con
+                más energía.
+              </p>
+            </div>
+            <div class="tip">
+              <img
+                src="images/fresco.svg"
+                alt="Ingredientes frescos"
+                class="tip-icon"
+              />
+              <p>
+                Prefiere frutas, verduras y granos frescos de temporada. Los
+                productos locales conservan mejor sus nutrientes, reducen el
+                impacto ambiental y tienen un sabor más auténtico.
+              </p>
+            </div>
+            <div class="tip">
+              <img src="images/agua.svg" alt="Hidratación" class="tip-icon" />
+              <p>
+                El cuerpo necesita agua para funcionar correctamente. Bebe al
+                menos 6 a 8 vasos al día y evita reemplazarla con gaseosas o
+                bebidas azucaradas. Hidratarte mejora tu energía, piel y
+                digestión.
+              </p>
+            </div>
+            <div class="tip">
+              <img
+                src="images/familia.svg"
+                alt="Disfrutar la comida"
+                class="tip-icon"
+              />
+              <p>
+                Comer en familia o con amigos fortalece los lazos y mejora la
+                experiencia de alimentación. Tomarte tiempo para saborear y
+                conversar ayuda a digerir mejor y a disfrutar realmente la
+                comida.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+<!--CARRUSEL BANNER-->
+<section id="banner-carousel" class="carousel">
+  
+  <div class="carousel-title">
+    <h2>Platos recomendados</h2>
+  </div>
+
+  <!-- Imágenes del carrusel -->
+  <div class="carousel-images">
+    <img src="images/tacos.jpeg" class="active" alt="Banner 1" />
+    <img src="images/sancocho.jpeg" alt="Banner 2" />
+    <img src="images/torta.jpeg" alt="Banner 3" />
+  </div>
+
+  <!-- Puntos indicadores -->
+  <div class="carousel-dots">
+    <span class="dot active" data-index="0"></span>
+    <span class="dot" data-index="1"></span>
+    <span class="dot" data-index="2"></span>
+  </div>
+</section>
+
+
+      <!--COMENTARIOS -->
+      <section id="blog" class="section blog">
+        <div class="section-inner">
+          <h2>Blog de Opiniones</h2>
+          <div class="comentarios">
+            <img src="images/comentario ingrid.png" alt="Comentario Ingrid" />
+            <img src="images/comentario juan.png" alt="Comentario Juan" />
+            <img src="images/comentario maria.png" alt="Comentario María" />
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="social">
+      <a href="#" aria-label="Facebook"
+        ><img src="images/facebook.svg" alt="Facebook"
+      /></a>
+      <a href="#" aria-label="Instagram"
+        ><img src="images/instagram.svg" alt="Instagram"
+      /></a>
+      <a href="#" aria-label="TikTok"
+        ><img src="images/tiktok.svg" alt="TikTok"
+      /></a>
+    </div>
+    <!--FOOTER-->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="left">
+          <p>© 2025Ingrid Serrano</p>
+        </div>
+      </div>
+    </footer>
+
+    <!--mensaje personalizado -->
+     <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const heroText = document.querySelector(".hero-content p");
+  if (!heroText) return;
+
+  const hour = new Date().getHours();
+  let newText = heroText.textContent;
+
+  if (hour >= 5 && hour <= 11) {
+    newText = "Arranca el día con algo rico para recargar energía y empezar con buen ánimo.";
+  } else if (hour >= 12 && hour <= 17) {
+    newText = "Es la hora del almuerzo, el momento perfecto para comer algo sabroso y seguir con fuerza.";
+  } else if (hour >= 18 && hour <= 23) {
+    newText = "Nada como cerrar el día con un plato bien preparado que se disfrute de verdad.";
+  } else {
+    newText = "A esta hora siempre cae un antojito, y nunca falta algo delicioso para picar";
+  }
+
+  heroText.textContent = newText;
+  
+});
+
+</script>
+<!--java externo-->
+<script src="script.js"></script>
+<div id="welcome-card" class="hidden"></div>
+<div id="lightbox" class="lightbox-overlay">
+  <div class="lightbox-content">
+    <span class="lightbox-close">✕</span>
+    <img src="" alt="Imagen ampliada" />
+  </div>
+</div>
+
+
+  </body>
+</html>
